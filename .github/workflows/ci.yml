@@ -33,7 +33,7 @@ jobs:
           php -l web/modules/custom/boilerplate_example/src/Controller/HealthController.php
 
       - name: Setup Helm
-        uses: azure/setup-helm@v4
+        uses: azure/setup-helm@v5
 
       - name: Helm lint
         run: helm lint charts/drupal-boilerplate
